@@ -44,6 +44,11 @@ strictly between 0 and 1 and false otherwise.
         }else
         {System.out.println("false");}
     }
+/*
+1.1.9 Write a code fragment that puts the binary representation of a positive integer N
+into a String s.
+*/
+
     public static void main(String[] args) {
         double x = 0.5, y = 1.2;
         //compareThreeInt(args);
@@ -61,5 +66,72 @@ c. if (a > b) c = 0;
 => Correct but better use if (a > b) {c = 0;}
 d. if (a > b) c = 0 else b = 0;
 => if (a > b) {c = 0;} else {b = 0;}
+
+1.1.6 What does the following program print?
+int f = 0;
+int g = 1;
+for (int i = 0; i <= 15; i++)
+{
+StdOut.println(f);
+f = f + g;
+g = f - g;
+}
+
+> 0
+> 1
+> 1
+> 2
+> 2
+> 4
+> 4
+> 8
+> 8
+> 16
+> 16
+> 32
+> 32
+> 64
+> 64
+> 128
+
+1.1.7 Give the value printed by each of the following code fragments:
+a. double t = 9.0;
+while (Math.abs(t - 9.0/t) > .001)
+t = (9.0/t + t) / 2.0;
+StdOut.printf("%.5f\n", t);
+> 3.00017
+
+b. int sum = 0;
+for (int i = 1; i < 1000; i++)
+for (int j = 0; j < i; j++)
+sum++;
+StdOut.println(sum);
+> 499500
+
+c. int sum = 0;
+for (int i = 1; i < 1000; i *= 2)
+for (int j = 0; j < N; j++)
+sum++;
+StdOut.println(sum);
+> cannot find symbol: variable N
+
+1.1.8 What do each of the following print?
+a. System.out.println('b');
+> b
+'b' is a single char literal. println(char) prints the character b directly without numeric conversion.
+
+b. System.out.println('b' + 'c');
+> 197
+'b' -> 98, 'c' -> 99
+
+c. System.out.println((char) ('a' + 4));
+> e
+'a' promotes to int (97), and 97 + 4 evaluates to 101.
+The explicit cast (char) converts 101 back into a char.
+Unicode/ASCII code point 101 corresponds to 'e', so println(char) prints e
+
+Explain each outcome.
+
+
 */
 
